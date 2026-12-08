@@ -63,8 +63,12 @@ D
 <img width="875" height="617" alt="image" src="https://github.com/user-attachments/assets/1f55270f-a94b-45af-9bbf-160e89874356" />
 
 
+<img width="800" height="705" alt="image" src="https://github.com/user-attachments/assets/7de639bf-b960-4a1e-81ad-d30f06f45a3a" />
 
-<img width="875" height="617" alt="image" src="https://github.com/user-attachments/assets/11f0fe7b-4a91-4a3b-b155-8d8cd2de30d5" />
+
+
+
+
 
 RESULT:
 Thus the given sketch is drawn and drafted using fusion 360
